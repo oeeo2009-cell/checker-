@@ -1,4 +1,9 @@
-pyrogram
-tgcrypto
-pyrolistener
-pytz
+requests
+os
+sys
+telebot
+random
+time
+os
+threading
+Thread
